@@ -1,13 +1,11 @@
 package rocky;
 
-import flixel.FlxGame;
-
-class RockyEngine extends FlxGame
+class RockyEngine extends RockyGame
 {
-	public static final VERSION = '0.0.0';
+	public static final VERSION = '0.0.3';
 
 	public function new()
 	{
-		super(0, 0, PlayState);
+		super(PlayState);
 	}
 }
